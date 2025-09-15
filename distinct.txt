@@ -1,0 +1,17 @@
+var set1 = [3, 1, 7, 9];
+var set2 = [2, 4, 1, 9, 3];
+var sumDistinct = 0;
+
+for (var i = 0; i < set1.length; i++) {
+    if (!set2.includes(set1[i])) {
+        sumDistinct += set1[i];
+    }
+}
+
+for (var i = 0; i < set2.length; i++) {
+    if (!set1.includes(set2[i])) {
+        sumDistinct += set2[i];
+    }
+}
+
+console.log("Sum of distinct elements:", sumDistinct);
